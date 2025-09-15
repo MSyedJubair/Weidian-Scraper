@@ -1,0 +1,7 @@
+selenium
+undetected-chromedriver
+pandas
+openpyxl
+tkinter
+re
+selenium_stealth
